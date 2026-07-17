@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+overflow:hidden;
+}
+
+.slide{transition:0.8s;
+height:100vh;
+display:none;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.active{
+display:flex;
+}
+
+h1{text-shadow:0 0 15px white;
+animation:glow 2s infinite alternate;
+font-size:45px;
+color:white;
+}
+
+p{
+font-size:22px;
+color:white;
+margin:20px;
+}
+.hearts{
+position:absolute;
+bottom:-50px;
+width:100%;
+font-size:30px;
+animation:float 5s infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-700px);
+opacity:0;
+}
+}
+button{
+padding:15px 35px;
+border-radius:30px;
+border:none;
+font-size:18px;
+color:#ff4d6d;
+background:white;
+}
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+
+to{
+text-shadow:0 0 30px pink;
+}
+}
+.birthday-img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid white;
+box-shadow:0 0 20px white;
+margin:20px 0;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="slide active">
+<h1>To,
+Dear Arpii</h1>
+<p>A special surprise for you 🎂</p>
+<button onclick="next()">Open Gift 🎁</button>
+</div>
+
+<div class="slide">
+<h1>You Are Special 💕</h1>
+<p>
+Today is a special day because it celebrates someone special. I hope every dream of yours comes true and your smile always stays the same. 🌸✨</p>
+<button onclick="next()">Next ➡️</button>
+</div>
+
+<div class="slide">
+<h1>Our Dreams 🌙</h1>
+<p> happiness, beautiful moments, and success. May we create many unforgettable memories and always support each other. 🌙❤️</p>
+<button onclick="next()">Next ➡️</button>
+</div>
+
+<div class="slide">
+<h1>Happy Birthday 🎂</h1>
+<div class="gallery">
+  <img src="IMG_20260711_181441_169.jpg" class="birthday-img">
+  <img src="IMG_20260711_181015_687.jpg" class="birthday-img">
+  <img src="IMG_20260711_181527_788.jpg" class="birthday-img">
+</div>
+<p>Keep smiling always </p>
+<button onclick="alert('I may not always say it, but you are truly special to me. ❤️ Happy Birthday! 🎂✨')">
+💌 Open This Letter
+</button>
+</button>>
+Click For Surprise 🎁
+</button>
+<div id="letter" style="display:none; margin-top:20px;">
+  <p>
+    I may not always say it, but you are truly special to me. ❤️
+    Thank you for being such an amazing person.
+    Happy Birthday! 🎂✨
+  </p>
+</div>
+
+
+<script>
+let i=0;
+let slides=document.querySelectorAll(".slide");
+
+function next(){
+slides[i].classList.remove("active");
+i++;
+slides[i].classList.add("active");
+}
+function showLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+</script>
+<div class="hearts">
+❤️ ❤️ ❤️ ❤️ ❤️
+                  ❤️ ❤️ ❤️ 
+</div>
+</body>
+</html>
